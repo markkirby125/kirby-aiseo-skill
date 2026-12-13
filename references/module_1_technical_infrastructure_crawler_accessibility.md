@@ -166,6 +166,7 @@ The source claims Google treats every canonical URL string as an immutable entit
 Do NOT apply this protocol indiscriminately across the site.
 
 **Hard gate:** If this URL was previously indexed and later flipped to `Crawled - currently not indexed` while sibling same-spec pages remain live, do **not** slug-reset. Route via §1.16 (rewrite or delete). Slug reset is for never-indexed zombies that meet all four criteria below.
+* **Copy-Only Pre-Gate & Direct-301 Invariant (`kb_get("seo.technical.indexation_and_architecture")`, `kb_get("seo.ai_search.qfo_bofu_and_rollback")`):** Before executing a §1.8 `301` slug reset on `Crawled - currently not indexed`, run a **copy-only practitioner rewrite first** (freeze URL, links, and schema -> `14–28d` recovery; litmus: next 30 similar pages not on Page 1). On any `301` pivot, issue a **direct `301` only — never `noindex` + GSC removal + `301`**; verify site TTFB `<600ms` (`<90ms` target) and GSC indexation ratio `>=90%` (`<=60%` signals sitewide devaluation/block).
 
 Execute a slug reset only when all four criteria are met:
 * **Criterion 1 (Low Competition Gap):** The target keyword is not aggressively targeted by competitors (competitors do not have the exact term in their URL slug or `<h1>`).
@@ -480,6 +481,8 @@ Different frontier LLMs demonstrate distinct retrieval heuristics during automat
   * **Brave Search Correlation & Direct Fan-Out (`eEQP8D3R7i4`):** Practitioners report strong correlation between **Brave Search** rankings and Claude Search citations, paired with shorter, direct query fan-outs compared to ChatGPT's long-tail incumbent-biased fan-outs (directional, single-source).
 * **Perplexity Retrieval Profile:**
   * Operates as a hybrid between GPT and Claude; exhibits strong sensitivity to real-time freshness tokens embedded directly within URLs and table headers.
+* **DeepSeek Search API Profile (`kb_get("seo.ai_search.multiformat_geo")`):**
+  * Scores candidates via host-level `authority` (`0–4`; `3–4` high, `1` small) and passage `rerank` (`0–3`; `>=1.5` high) behind a `geo_manip_filter` (omitted URLs fail silently). Fix `rerank <1.5` with fresher dates + practitioner specificity; offset `authority = 1` by pairing third-party hubs (`GitHub`, `npm`, `LinkedIn`, `Checkatrade`).
 
 #### D. Jeffrey Dean’s "Source Term Vector" Patent
 Google's core engineering architecture (Jeffrey Dean) assigns a mathematical vector of terms and concepts directly to the **brand entity** based on historical query co-occurrences.
@@ -607,6 +610,7 @@ If the URL was **never meant to be indexed** (tracking parameters, HTTP/HTTPS du
 **Mueller test:** “What is missing from the index if this page is not in it?” Same-spec page 30 has already been answered 29 times on this domain. Volume is allowed; sameness at volume is not (§2.8).
 
 **Rewrite quality gate:** Before resubmitting a rewritten URL, re-run §2.32B's Pre-Publishing Acid Test: *“Could a competitor publish a near-identical version of this page tomorrow using the same prompt and methodology?”* A rewrite that still answers YES will be re-rejected.
+**Copy-Only Pre-Gate & Technical Thresholds (`kb_get("seo.technical.indexation_and_architecture")`, `kb_get("seo.ai_search.qfo_bofu_and_rollback")`):** For `Crawled - currently not indexed`, always run a **copy-only practitioner rewrite first** (freeze URL, internal links, and schema -> `14–28d` recovery; litmus: next 30 pages not on Page 1) before escalating to a §1.8 `301` slug reset or `410`; on any `301` pivot, use **direct `301` only — never `noindex` + GSC removal + `301`**. Baseline crawl health gates: TTFB `<600ms` (`<90ms` target) and GSC indexation ratio `>=90%` (`<=60%` indicates devaluation or crawl block).
 
 #### Failure-mode router
 

@@ -71,3 +71,11 @@ When asked to perform AI SEO tasks, **do not guess**. Instead, review the module
 ## ✅ Pre-Deploy Checklist
 - Always explicitly mention which Module you are reading and applying.
 - Validate that your output adheres strictly to the constraints in the chosen Module.
+
+## Canonical Knowledge Base (`agent-kb`)
+Pull compact ground-truth specifications via `kb_get(...)`:
+- `kb_get("seo.ai_search.qfo_bofu_and_rollback")` — authority-tiered BOFU, 72h QFO rollback, direct-301 invariant
+- `kb_get("seo.core_updates.dec2026_entity_and_topical_map")` — Dec 2026 3-bucket attributes, claim-mismatch fixes, pruned topical maps
+- `kb_get("seo.ai_search.multiformat_geo")` — YouTube citation split, 6.81d IndexNow pickup, DeepSeek Search API
+- `kb_get("seo.technical.indexation_and_architecture")` — copy-only 14–28d recovery gate, TTFB `<600ms`, GSC ratio `>=90%`
+- `kb_get("seo.onpage.geo_and_ctr")` — 13mo NavBoost SERP 5-archetype mirroring, PAA-under-#1 gate, `"Just Updated"` CTR hook

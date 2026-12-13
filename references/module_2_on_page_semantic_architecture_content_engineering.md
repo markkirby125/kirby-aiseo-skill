@@ -230,9 +230,11 @@ ClickUp published hundreds of "Best [X]" listicles at scale, force-ranked themse
 Across audits (reported, single-source, unverified) spanning 20 client brands and hundreds of prompts, AI citation rates follow an engine-specific latency hierarchy:
 1. **Tier 1 (Highest Velocity / Immediate Ingestion — `2–4 Weeks`):** Google AI Overviews (AIO) and Google AI Mode. Because they directly query Google's live web index, well-optimized first-party BOFU content achieves citation and recommendation lift here within **2–4 weeks**.
 2. **Tier 2 (Intermediate Velocity):** Perplexity and Google Gemini.
-3. **Tier 3 (Extended Latency / Lagging — `60–120 Days`):** ChatGPT Search. Citing brand pages in ChatGPT lags Google AIO significantly (**60–120 days**) due to higher reliance on third-party comparison consensus, slower crawler refresh, and strict reasoning filters.
-* **Synthesis Recommendation Share + Conversions (Beyond Raw Citations):** Being listed as a footnote URL in a retrieval tray does not mean the engine recommended your brand. Track **Synthesis Recommendation Share** (the percentage of `3–5×` multi-run + multi-turn test runs where the synthesized prose explicitly names and recommends `[Brand]` for the target use case) alongside footnote citations and attributed conversions across the `2–4 week` (AIO) vs. `60–120 day` (ChatGPT) evaluation windows.
-* **C-Suite Stakeholder Guidance:** Inform executive leadership that citation and recommendation gains in Google AI Overviews (`2–4 weeks`) precede ChatGPT inclusion by `60–120 days`. Trailing ChatGPT metrics reflect platform architecture latency, not campaign ineffectiveness.
+3. **Tier 3 (Split Latency — ChatGPT Search, `kb_get("seo.ai_search.multiformat_geo")`):**
+   * **Active Bing IndexNow Push:** Strip UTM/share params + sync XML `lastmod` (`OAI-SearchBot`/`Bingbot` allowed) -> **median `6.81d` pickup** (re-check Day 7 & Day 21; stop sprint at `50%` visibility and rotate to next subservice).
+   * **Passive 3P Consensus (`60–120 Days`):** Unpushed domains and passive third-party comparison consensus lag Google AIO by **60–120 days** due to slower crawler refresh and multi-step reasoning filters.
+* **Synthesis Recommendation Share + Conversions (Beyond Raw Citations):** Being listed as a footnote URL in a retrieval tray does not mean the engine recommended your brand. Track **Synthesis Recommendation Share** (the percentage of `3–5×` multi-run + multi-turn test runs where the synthesized prose explicitly names and recommends `[Brand]` for the target use case) alongside footnote citations and attributed conversions across the `2–4 week` (AIO), `6.81d` (active IndexNow ChatGPT push), and `60–120 day` (passive ChatGPT consensus) evaluation windows.
+* **C-Suite Stakeholder Guidance:** Inform executive leadership of the split: active Bing IndexNow pushes drive ChatGPT pickup at a **median `6.81d`**, whereas passive third-party consensus lags Google AI Overviews (`2–4 weeks`) by `60–120 days`. Trailing passive consensus metrics at week 4 reflect platform architecture latency, not campaign ineffectiveness.
 
 #### C. The Challenger "Competitor A vs Competitor B" Intercept Matrix
 For challenger brands or new market entrants lacking direct brand search volume:
@@ -303,8 +305,10 @@ A reported, single-source, unverified trade-niche tactic maps one service across
 
 In competitive SERPs where multiple rival domains possess equivalent domain authority and match the primary keyword across their URL slugs and `<h1>` tags, keyword placement alone no longer determines ranking order.
 
-#### A. The NavBoost CTR Tie-Breaker
-Google tests contending pages head-to-head through user behavioral telemetry (SERP click-through rates and post-click dwell time). When a searcher queries a transactional term, the listing that secures the highest organic CTR while minimizing immediate SERP returns wins the permanent #1 position. Title tags must be engineered for maximal psychological click-pull, not passive keyword stuffing.
+#### A. The NavBoost CTR Tie-Breaker & 13-Month SERP Centerpiece Mirroring (`kb_get("seo.onpage.geo_and_ctr")`)
+Google tests contending pages head-to-head through user behavioral telemetry (SERP click-through rates and post-click dwell time across a rolling `13-month` NavBoost memory window). When a searcher queries a transactional term, the listing that secures the highest organic CTR while minimizing immediate SERP returns wins the permanent #1 position. Title tags must be engineered for maximal psychological click-pull, not passive keyword stuffing:
+* **2-Minute Incognito Title & Centerpiece Check:** Inspect the live SERP in incognito, log the dominant top module and top-3 viewports, and echo your above-the-fold proof directly inside `<title>` (swapping static year hooks like `(2026)` for `"Just Updated"` where tested).
+* **SERP 5-Archetype Mirroring & PAA-Under-#1 Gate:** Mirror the dominant SERP archetype above the fold (`local`: rating+24/7+1hr+tel | `visual`: gallery | `demo`: video | `def`: PAA | `ecom`: grid). If a `People Also Ask` block sits immediately below Result #1, treat it as a pogo-sticking diagnostic and inject 2–3 sentence `H2`/`H3` answers for the omitted top-3 PAAs plus spoke links (paired with §2.27).
 
 #### B. The 3-Part Title Tag Architecture
 Every commercial and transactional page title must follow the strict tripartite format:
@@ -900,7 +904,7 @@ Copywriters frequently default to ambiguous brand taglines and emotional abstrac
 * **Placement Hierarchy:** Creative storytelling, brand ethos, founder narratives, and philosophical statements belong strictly **below the fold** or within the dedicated About page. The first fold is an operational landing runway.
 
 #### C. NavBoost & LLM Retrieval Gatekeeping Impact
-* **NavBoost Satiation:** Google's NavBoost algorithm tracks post-click user satisfaction. A clear, literal first fold answers the search query immediately, preventing immediate return clicks to the SERP.
+* **NavBoost Satiation (13-Month SERP Centerpiece Mirroring & PAA-Under-#1 Gate — `kb_get("seo.onpage.geo_and_ctr")`):** Google's `13-month` NavBoost window tracks post-click satisfaction. Mirror the live SERP's dominant centerpiece archetype above the fold (`local`: rating+24/7+1hr+tel | `visual`: gallery | `demo`: video | `def`: PAA | `ecom`: grid) and echo that proof in `<title>` (§2.18). Whenever a `PAA` box appears directly below Result #1, diagnose pogo-sticking and add 2–3 sentence `H2`/`H3` answers covering the top-3 omitted PAAs + spoke links.
 * **ChatGPT & Perplexity Gatekeeping:** Frontier LLM retrieval layers (`ref_type: search`) evaluate the page title, `<h1>`, and first 100 words to determine whether candidate URLs directly answer a user's prompt. Literal entity alignment guarantees retrieval inclusion where poetic taglines cause the crawler to bypass the domain.
 
 **The 2-Second Money Page Checklist**
@@ -1436,6 +1440,9 @@ Three gates decide this same architectural question. Apply them in order; a quer
   * **3. Privacy Policy & Terms** — publish what your jurisdiction requires (registered company number); tax IDs only as a deliberate, documented disclosure decision — never as a default.
   * **4. Returns / Shipping / Cancellation Policies** — commercial credibility validation for transactional queries.
 * **Protocol:** Make each claim specific, countable, and consistent with third-party records (Companies House, state filings) and your SSOT `"My Business Facts"` page (§2.51). Vague credibility statements ("years of experience", "trusted by thousands") are discarded by evaluative queries. Ensure `OAI-SearchBot` and `PerplexityBot` are explicitly allowed on `/trust/` and `/about/` (§1.22).
+* **Dec 2026 Registry Claim-Mismatch Fixes (`kb_get("seo.core_updates.dec2026_entity_and_topical_map")`):** Live ChatGPT vetting cross-checks self-claims directly against Companies House, directors, filing history, Trustpilot, and scam checkers (`30+` sources):
+  * **`sole_trader_to_ltd_gap`:** State explicitly *"Trading since `[Year]`, incorporated as Ltd in `[Year]`"*, link Companies House, document founder career history on `/about`, and mirror `foundingDate`/`founder`/`sameAs` in JSON-LD.
+  * **`warranty_gt_company_age`:** Never advertise a guarantee longer than verifiable trading age unless backed by a named insurance-backed guarantee provider linked directly on the service page.
 * **Caution (OSINT over-disclosure):** Publish only public-record-safe data. Do not expose staff PII beyond role-level attribution, and treat exact registration/tax identifiers as a deliberate disclosure decision, not a default.
 
 ### **2.39 The Dual Topical Maps Protocol (On-Page vs. Off-Page Separation)**
@@ -1572,7 +1579,10 @@ Three gates decide this same architectural question. Apply them in order; a quer
 
 *Source: Rob Hoffman, "How To Build A Page That Ranks #1 On ChatGPT (AI SEO Tutorial)" (Teamtown / Superside Alternatives production architecture, 2026). Compliant operationalization of Bucket 2 BOFU Comparison/Alternatives (§2.16B–C) and the antithesis of Lily Ray Penalized Template #5 (§2.32). Above-the-fold CRO, 4-CTA quad-pack, and switching SOP live in `../../kirby-text-first-cro/SKILL.md` (§1.9, §4.1, §6.1–§6.4); symmetrical tradeoff tables and context saturation matrices live in `../../kirby-decision-engine-optimization/SKILL.md` (Module 2 §2.5.2, Module 7 §7.2); review schema defense lives in `../../kirby-technical-aeo/SKILL.md` Phase 4.*
 
-#### A. The Unbranded-to-Branded Cluster Sequencing Rule
+#### A. The Unbranded-to-Branded Cluster Sequencing Rule & Authority-Tiered BOFU Carve-Out
+* **Authority-Tiered BOFU Carve-Out (`kb_get("seo.ai_search.qfo_bofu_and_rollback")`, `kb_get("seo.onpage.geo_and_ctr")`):**
+  * **`<1yr` Low-Authority Domains:** Use a clean category slug (`/best-x-software`), put the **top-3 dominant rivals in `<title>` + `<h1>`**, open with an above-fold feature/price/compatibility matrix, review **6–10 rivals first**, and critique **architectural philosophy** (never fabricated hands-on testing). High-authority domains can generalize multi-brand slugs via Google synonyms.
+  * **Kill the Skyscraper & Title Freshness:** Focused QFO pages ranking in **positions 11–15** earn AI inclusion and carry traffic to BOFU (beating monolithic skyscrapers). Where controlled CTR tests support it (§2.18 / `seo.onpage.geo_and_ctr`), swap static year tags like `(2026)` in `<title>` for `"Just Updated"`.
 * **Sequence:** Build **`[Competitor] Alternatives` hub pages FIRST** (capturing high-intent unbranded demand generated by VC-backed incumbents' paid ad spend), then build **`[Our Brand] vs [Competitor]`** and **`[Competitor A] vs [Competitor B]` 1v1 Versus spoke pages SECOND**.
 * **Mechanism:** Prospects experiencing pricing or contract shock on an incumbent's site rarely know a challenger brand by name; they search `"[Incumbent] alternatives"` on Google and ChatGPT. Once they land on the Alternatives Hub and evaluate your brand at Position #1, contextual internal links inside the competitor cards and decision matrix (§10.11F carve-out) route them to 1v1 Versus pages while feeding pairwise entity relationships to LLM crawlers.
 

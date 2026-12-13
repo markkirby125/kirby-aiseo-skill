@@ -40,6 +40,7 @@
 * The goal is **multi-asset synthesis ownership**.
 * You must secure the 1st, 2nd, and 3rd places within the AI overview's citation carousel.
 * To achieve this, optimize varied asset types simultaneously (e.g., a blog post, a YouTube video, and a press release or LinkedIn article).
+* **Dec 2026 YouTube Citation Split (`kb_get("seo.ai_search.multiformat_geo")`):** YouTube drives **`25.9%`** of Google AIO citations (`#1`, ~2× Reddit) but only **`0.0–0.1%`** in ChatGPT Search and **`0.3%`** in local AIOs (route local to GBP/directories/project pages, ChatGPT to Bing web/PR/directories). Publish **`5–8m` long-form videos with chapters** (`92–94%` of cited videos) rather than Shorts (`5.7–7.9%`).
 * This multi-placement strategy completely dominates the model's synthesized response.
 
 ### **10.6 The Internal Linking "Click-Weight" Theory & The $50k Reported Minimums**
