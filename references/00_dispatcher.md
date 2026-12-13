@@ -17,7 +17,7 @@ When asked to perform AI SEO tasks, **do not guess**. Instead, review the module
 - **Module 8**: Vulnerable Footprints vs. Resilient Asset Architecture (Quick Reference) -> Read `./module_8_quick_reference_vulnerable_footprints_vs_resilient_asset_architecture.md`
 - **Module 9**: Site-Specific Implementation Checklists -> Read `./module_9_site_specific_implementation_checklists.md`
 - **Module 10**: Gap-Analysis Supplementary Protocols (Remaining September 2026 Research Updates) -> Read `./module_10_gap_analysis_supplementary_protocols_september_2026_research_update.md`
-- **Module 14**: Defensive GEO & AI Reputation Management (ORM) (Mitigating negative AI Overviews, crisis management pre-planning, on-domain Reddit rebuttal architecture §14.4) -> Read `./module_14_defensive_geo_ai_orm_ann_smarty_ep_1186.md`
+- **Module 14**: Defensive GEO & AI Reputation Management (ORM) (Mitigating negative AI Overviews, crisis management pre-planning, on-domain Reddit rebuttal architecture §14.4, anti-bias `-brand` exclusion defense & SAFE multi-brand partitioning §14.5) -> Read `./module_14_defensive_geo_ai_orm_ann_smarty_ep_1186.md`
 - **Module 15**: October 2026 Metadata Fact-Check Mandate & SRA Compliance Boundaries (per-surface metadata verification, Site Reputation Abuse boundary test, autonomous-agent publishing gate) -> Read `./module_15_october_2026_metadata_fact_check_sra_boundaries.md`
 - **Module 16**: Post-Update Indexing Latency & Propagation Expectations (Illyes Oct 2026 benchmarks; 1-Hour SEO Update verdict windows, per-change-class propagation table) -> Read `./module_16_post_update_indexing_latency.md`
 - **Module 17**: Scaled AI Content Collapse Autopsy & Quarantine Protocols (Grokipedia Case Study - Ep. 1197) -> Read `./module_17_scaled_ai_collapse_autopsy_and_quarantine_protocols.md`
@@ -79,3 +79,4 @@ Pull compact ground-truth specifications via `kb_get(...)`:
 - `kb_get("seo.ai_search.multiformat_geo")` — YouTube citation split, 6.81d IndexNow pickup, DeepSeek Search API
 - `kb_get("seo.technical.indexation_and_architecture")` — copy-only 14–28d recovery gate, TTFB `<600ms`, GSC ratio `>=90%`
 - `kb_get("seo.onpage.geo_and_ctr")` — 13mo NavBoost SERP 5-archetype mirroring, PAA-under-#1 gate, `"Just Updated"` CTR hook
+- `kb_get("seo.ai_search.anti_bias_and_multibrand")` — `-brand` exclusion fan-outs, Trust-First/Copy-Zero arbitrage, clean SVO homepage fact blocks, and SAFE zero-link multi-brand partitioning
