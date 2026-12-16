@@ -1140,7 +1140,9 @@ Before approving any page—whether generated via AI, offshore writers, or in-ho
 
 `Pre-Publishing Gate = Q: "Could a competitor publish a near-identical version of this page tomorrow using the same prompt and methodology?"`
 * If the answer is **YES**: The page has zero proprietary Information Gain and must be rejected. Regardless of grammatical elegance or readability, it represents redundant commodity data waiting for algorithmic demotion.
-* If the answer is **NO**: The page carries unique, un-reproducible operational assets and is cleared for publication.
+* If the answer is **NO**: The page carries unique, un-reproducible operational assets and is cleared for publication, subject to the Commodity Heading Trap below and the Module 20 drift gate.
+* **Commodity Heading Trap:** Flag and reject drafts whose **full section sequence** mirrors generic commodity LLM boilerplate (`"What is [X]?" -> "Benefits of [X]" -> "How to Choose [X]" -> "Conclusion"`). An isolated genuine `"What is [X]?"` heading is acceptable when required by intent; replace boilerplate multi-section skeletons with specific buyer constraints, diagnostic criteria, or recurring multi-run fan-out questions (§2.28B / §2.51B).
+* **Compressed Thin-Content Detection Window (`kb_get("seo.ai_search.offpage_topical_map")`, Kasra Dash, Dec 2026 — reported, single-source, unverified):** Practitioner observations report Google's suppression of thin or commodity AI pages compressing from a historical `6–12 month` lag toward **`~1 month`**. Treat low-effort filler as carrying near-immediate devaluation risk rather than a multi-quarter grace period; enforce this Acid Test and Module 20 before publication.
 
 #### C. Local Information Gain vs. The B2B SaaS Deficit
 B2B software and digital product companies suffer an extreme information-gain deficit: every fact about their software is already published across G2, Capterra, Reddit, and vendor documentation, forcing them into commoditized content churn. 

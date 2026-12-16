@@ -23,7 +23,7 @@ When asked to perform AI SEO tasks, **do not guess**. Instead, review the module
 - **Module 17**: Scaled AI Content Collapse Autopsy & Quarantine Protocols (Grokipedia Case Study - Ep. 1197) -> Read `./module_17_scaled_ai_collapse_autopsy_and_quarantine_protocols.md`
 - **Module 18**: The Anti-Slop Detection Boundary & Quality Raters Page Audit (Whitespark E48 & E50; GeneratePress-style minimal-DOM editorial substance & short-window quality signals §18.3) -> Read `./module_18_ai_slop_detection_boundary_and_quality_raters_audit.md`
 - **Module 19**: 9,249-Study Meta-Evidence, Controlled On-Page & Anchor Invariants (SearchPilot controlled title experiments, orphan inlinking measured findings, footer link gain mechanisms & PPC risk, AEO citation drivers (reported, single-source, unverified) — Ep. 1191 audio / Ep. 1207 YouTube; Zenodo DOI: 10.5281/zenodo.22768160) -> Read `./module_19_9249_study_meta_evidence_controlled_onpage_and_anchor_invariants_ep_1207.md`
-- **Module 20**: Pre-Publication Semantic Drift Gate ("Before You Publish": score candidate keywords against existing site pages before drafting, including concrete Page-Focus Audit negative drift examples §20.5) -> Read `./module_20_pre_publication_semantic_drift_gate.md`
+- **Module 20**: Pre-Publication Semantic Drift Gate ("Before You Publish": score candidate keywords against existing site pages before drafting, including concrete Page-Focus Audit negative drift examples §20.5 and Anti-Weekly-Blog Pre-Purchase Litmus Gate §20.6) -> Read `./module_20_pre_publication_semantic_drift_gate.md`
 
 ## When to Use
 - You need to optimize content for AI search engines (ChatGPT, Perplexity, Gemini).
@@ -80,3 +80,5 @@ Pull compact ground-truth specifications via `kb_get(...)`:
 - `kb_get("seo.technical.indexation_and_architecture")` — copy-only 14–28d recovery gate, TTFB `<600ms`, GSC ratio `>=90%`
 - `kb_get("seo.onpage.geo_and_ctr")` — 13mo NavBoost SERP 5-archetype mirroring, PAA-under-#1 gate, `"Just Updated"` CTR hook
 - `kb_get("seo.ai_search.anti_bias_and_multibrand")` — `-brand` exclusion fan-outs, Trust-First/Copy-Zero arbitrage, clean SVO homepage fact blocks, and SAFE zero-link multi-brand partitioning
+- `kb_get("seo.ai_search.offpage_topical_map")` — Two-layer off-page topical map, 1-vs-5 corroboration heuristic, negative-sentiment gate, and compressed thin-content detection window
+- `kb_get("seo.technical.agentic_seo_workflows")` — Anti-weekly-autoblog commercial gate, coding-agent Git/staging guardrails, and EMD/GitHub-star concentration caveats
