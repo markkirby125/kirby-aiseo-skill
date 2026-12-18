@@ -81,4 +81,5 @@ Pull compact ground-truth specifications via `kb_get(...)`:
 - `kb_get("seo.onpage.geo_and_ctr")` — 13mo NavBoost SERP 5-archetype mirroring, PAA-under-#1 gate, `"Just Updated"` CTR hook
 - `kb_get("seo.ai_search.anti_bias_and_multibrand")` — `-brand` exclusion fan-outs, Trust-First/Copy-Zero arbitrage, clean SVO homepage fact blocks, and SAFE zero-link multi-brand partitioning
 - `kb_get("seo.ai_search.offpage_topical_map")` — Two-layer off-page topical map, 1-vs-5 corroboration heuristic, negative-sentiment gate, and compressed thin-content detection window
+- `kb_get("seo.ai_search.about_and_faq_architecture")` — 3-Page Operational Trust Split (`/about` vs `/faq` vs `/brand-facts` SSOT), 6-block `About [Brand]` rebuild, `[Brand]+awards` fan-out backfire, Two-Tier conversation-mined FAQs, Hybrid SERP-Overlap Triage, and May 2026 `FAQPage` retirement
 - `kb_get("seo.technical.agentic_seo_workflows")` — Anti-weekly-autoblog commercial gate, coding-agent Git/staging guardrails, and EMD/GitHub-star concentration caveats
